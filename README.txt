@@ -1,0 +1,1 @@
+The Journey V5 — iPad layout. Upload all files to GitHub Pages root. Export old backup before switching origin. Camera model requires internet; experimental. No personal data should be uploaded to hosting.
