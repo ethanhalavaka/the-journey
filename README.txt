@@ -1,1 +1,1 @@
-V6 incremental iPad update. Upload all files to existing GitHub Pages root. Back up first. Camera preview and manual training counts; no automatic ball detection.
+The Journey V5 — iPad layout. Upload all files to GitHub Pages root. Export old backup before switching origin. Camera model requires internet; experimental. No personal data should be uploaded to hosting.
